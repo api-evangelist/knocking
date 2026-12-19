@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Knocking is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Knocking is a media collaboration platform founded in 2017 that operates marketplaces connecting consumer brands with national and local media. It provides a SaaS analytics dashboard called Mission Control™ that delivers real‑time insights on viewership, web traffic, and sales, enabling brands to unlock new revenue streams through premium content and seamless audience engagement.
 
-**Areas:** Company
+**Areas:** Company · Media · SaaS · Analytics · Marketplace
 
 ## Knocking on APIs.io
 
 Everything profiled for Knocking is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/knocking/](https://apis.io/providers/knocking/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Knocking API](https://apis.io/apis/knocking/knocking-api/) — API reference not publicly machine-readable; documentation pages return HTML without a spec.
 
 ### Published properties
 
@@ -86,43 +90,45 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.knocking.com)
+- [Blog](https://www.knocking.com/blog)
+- [Privacy policy](https://www.knocking.com/privacypolicy)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 9.1** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 8.5 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 21.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
@@ -132,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/knocking/](https://apis.io/providers/knocking/).
 
